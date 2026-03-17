@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Meu Primeiro Jogo Web</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Jogo da Velha</h1>
+
+<div class="placar">
+    <div>Jogador X: <span id="pontosX">0</span></div>
+    <div>Jogador O: <span id="pontosO">0</span></div>
+</div>
+
+<div id="tabuleiro" class="tabuleiro">
+    <div class="celula" data-index="0"></div>
+    <div class="celula" data-index="1"></div>
+    <div class="celula" data-index="2"></div>
+    <div class="celula" data-index="3"></div>
+    <div class="celula" data-index="4"></div>
+    <div class="celula" data-index="5"></div>
+    <div class="celula" data-index="6"></div>
+    <div class="celula" data-index="7"></div>
+    <div class="celula" data-index="8"></div>
+</div>
+
+<h2 id="status">Vez do Jogador X</h2>
+<div class="controles">
+    <button onclick="reiniciarJogo()" class="btn-jogo">Reiniciar Partida</button>
+    <button onclick="resetarPlacar()" class="btn-reset">Zerar Placar</button>
+</div>
+    <script src="script.js"></script>
+</body>
+</html>
+
